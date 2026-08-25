@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT License"
+
+[[mods]]
+modId="x_supertools"
+version="2.0-forge"
+displayName="x_supertools"
+logoFile="logo.png"
+credits="Originally created with MCreator, ported to Forge"
+authors="Racxus"
+description='''Super Tools - pickaxe, axe, shovel, hoe, and sword that are already
+maxed out the moment you craft them. No enchanting required.'''
+
+[[dependencies.x_supertools]]
+    modId="forge"
+    mandatory=true
+    versionRange="[52,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.x_supertools]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"

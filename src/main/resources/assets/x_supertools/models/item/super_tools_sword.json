@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "x_supertools:item/super_tools_sword"
+  }
+}
